@@ -165,7 +165,7 @@
     
     애플리케이션을 컨테이너 이미지로 변환하는 오픈 소스 도구로 애플리케이션의 언어, 프레임워크 및 종속성에 따라 빌드를 자동으로 처리한다.
     
-    Spring Boot와 함께 사용할 수 있으며, Spring Boot 애플리케이션을 빌드하고 이미지를 생성하기 위해 Spring Boot와 Buildpacks를 결합하여 사용할 수 있다.<br/>
+    Spring Boot와 함께 사용할 수 있으며, Spring Boot 애플리케이션을 빌드하고 이미지를 생성하기 위해 Spring Boot와 Buildpacks를 결합하여 사용할 수 있다.<br/><br/>
     
 **[Jib와 Buildpacks의 차이점]**
 
