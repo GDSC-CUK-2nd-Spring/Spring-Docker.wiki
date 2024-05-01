@@ -167,6 +167,7 @@
     
     Spring Boot와 함께 사용할 수 있으며, Spring Boot 애플리케이션을 빌드하고 이미지를 생성하기 위해 Spring Boot와 Buildpacks를 결합하여 사용할 수 있다.<br/><br/>
     
+
 **[Jib와 Buildpacks의 차이점]**
 
   Jib은 이미 빌드된 애플리케이션 JAR 파일을 이용하여 이미지를 빌드하는 반면, Buildpacks는 소스 코드나 JAR 파일을 이용하여 이미지를 빌드한다.
