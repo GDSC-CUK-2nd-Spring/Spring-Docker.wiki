@@ -118,8 +118,8 @@
 <br/>
 **[ Docker Maven Plugin와의 차이점 ]**
 
-- Spotify Docker Maven Plugin는  Spotify에서 개발한 플러그인으로, 프로젝트의 Dockerfile을 기반으로 Docker 이미지를 빌드한다.  Dockerfile과 함께 사용되며, Dockerfile을 수정하거나 커스터마이징하여 이미지 빌드 과정을 제어할 수 있다. 반면 Docker Maven Plugin은 Dockerfile 대신에 Maven 설정을 기반으로 이미지를 빌드하며, 추가적인 설정 없이도 기본적인 이미지 빌드를 제공한다.
-- Spotify Docker Maven Plugin은 Docker 설치를 필요로 하지 않으며 Docker Daemon에 의존하지 않고도 이미지를 빌드할 수 있다. 반면 Docker Maven Plugin은 Docker Daemon에 의존하여 Docker가 로컬 시스템에 설치되어 있어야 한다.<br/>
+- Spotify Docker Maven Plugin는  Spotify에서 개발한 플러그인으로, 프로젝트의 Dockerfile을 기반으로 Docker 이미지를 빌드한다.  Dockerfile과 함께 사용되며, **Dockerfile을 수정하거나 커스터마이징하여 이미지 빌드 과정을 제어할 수** 있다. 반면 Docker Maven Plugin은 Dockerfile 대신에 **Maven 설정을 기반으로 이미지를 빌드하며, 추가적인 설정 없이도 기본적인 이미지 빌드를 제공**한다.
+- Spotify Docker Maven Plugin은 **Docker 설치를 필요로 하지 않으며 Docker Daemon에 의존하지 않고도 이미지를 빌드**할 수 있다. 반면 Docker Maven Plugin은 **Docker  Daemon에 의존하여 Docker가 로컬 시스템에 설치되어 있어야** 한다.<br/>
 <br/>
 
 ### 2-3.**Spring Boot Maven Plugin**
