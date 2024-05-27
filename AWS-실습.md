@@ -257,8 +257,12 @@ EC2에서는 보안그룹 규칙을 통해 EC2 인스턴스로 들어오고 나�
 ![image](https://github.com/GDSC-CUK-2nd-Spring/Spring-Docker/assets/112852595/35eca793-931f-47a3-ae87-ff9eecdc9ee5)
 ![image](https://github.com/GDSC-CUK-2nd-Spring/Spring-Docker/assets/112852595/95d2ef6e-453b-4fa1-ac51-0d237d72681b)
 
-보안그룹이 생성된 규칙으로 잘 변경된 것을 확인할 수 있다.
+보안그룹이 생성된 규칙으로 잘 변경된 것을 확인할 수 있다.<br><br>
 
+💸과금 주의💸
+
+EC2용 AWS 프리 티어에는 2024년 2월 1일부터 처음 12개월 동안 매월 750시간의 퍼블릭 IPv4 주소 사용이 포함된다.
+매달 750시간 이상 사용하는 경우, 혹은 계정에는 할당되었으나 EC2 인스턴스에 연결하지 않은 유휴 퍼블릭 IPv4 주소에는 요금이 부과되는 점을 유의해야 한다.
 <br/><br/><br/>
 
 - 참고
